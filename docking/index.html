@@ -8,90 +8,134 @@
     <title>Docking molecular - Gripe española</title>
 
     <style>
-    * {
-        box-sizing: border-box;
-    }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f1f3f5;
+            color: #212529;
+            line-height: 1.7;
+            margin: 0;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
 
-    body {
-        margin: 0;
-        padding: 0;
-        font-family: Arial, sans-serif;
-        background-color: #101820;
-        color: #e5e9ec;
-        line-height: 1.6;
-    }
+        header, main, footer {
+            width: 100%;
+            max-width: 950px;
+            box-sizing: border-box;
+        }
 
-    header {
-        background-color: #1b2b36;
-        padding: 30px 20px;
-        text-align: center;
-        border-bottom: 3px solid #4b9b8a;
-    }
+        header, main {
+            background-color: #ffffff;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+        }
 
-    header h1 {
-        color: #78c9b5;
-        margin-bottom: 10px;
-    }
+        header {
+            margin-bottom: 20px;
+            border-top: 5px solid #52796f;
+        }
 
-    nav {
-        background-color: #17232c;
-        padding: 12px;
-        text-align: center;
-    }
+        h1 {
+            font-size: 2.1rem;
+            color: #243b36;
+            line-height: 1.3;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
 
-    nav a {
-        color: #78c9b5;
-        text-decoration: none;
-        margin: 0 12px;
-    }
+        h2 {
+            font-size: 1.55rem;
+            color: #354f52;
+            margin-top: 15px;
+            margin-bottom: 15px;
+        }
 
-    nav a:hover {
-        color: white;
-        text-decoration: underline;
-    }
+        h3 {
+            color: #52796f;
+            margin-bottom: 8px;
+        }
 
-    main {
-        max-width: 1000px;
-        margin: 30px auto;
-        padding: 0 20px;
-    }
+        p, li {
+            font-size: 1.05rem;
+            color: #475569;
+        }
 
-    section {
-        background-color: #1b2b36;
-        padding: 25px;
-        margin-bottom: 25px;
-        border-radius: 8px;
-        border-left: 4px solid #4b9b8a;
-    }
+        p {
+            margin-bottom: 18px;
+        }
 
-    h2 {
-        color: #78c9b5;
-        margin-top: 0;
-    }
+        ul, ol {
+            padding-left: 25px;
+        }
 
-    p {
-        color: #d0d8dd;
-    }
+        li {
+            margin-bottom: 10px;
+        }
 
-    a {
-        color: #78c9b5;
-    }
+        strong {
+            color: #354f52;
+        }
 
-    img {
-        max-width: 100%;
-        height: auto;
-        border-radius: 6px;
-    }
+        hr {
+            border: 0;
+            border-top: 1px solid #e2e8f0;
+            margin: 30px 0;
+        }
 
-    footer {
-        text-align: center;
-        padding: 20px;
-        background-color: #17232c;
-        color: #8999a3;
-        margin-top: 40px;
-    }
-</style>
+        figure {
+            margin: 25px auto;
+            text-align: center;
+            max-width: 100%;
+        }
 
+        figure img {
+            max-width: 100%;
+            max-height: 550px;
+            object-fit: contain;
+            border-radius: 9px;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        figcaption {
+            color: #64748b;
+            font-size: 0.9rem;
+            margin-top: 9px;
+            font-style: italic;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+
+            header, main {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 1.65rem;
+            }
+
+            h2 {
+                font-size: 1.3rem;
+            }
+
+            p, li {
+                font-size: 1rem;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -104,7 +148,6 @@
             llamado zanamivir a una proteína del virus de la gripe española
             de 1918, utilizando programas informáticos.
         </p>
-
     </header>
 
     <hr>
@@ -121,6 +164,11 @@
                 inhabilitar el virus mediante el uso de una proteína diana.
             </p>
 
+            <figure>
+                <img src="h1n1.png" alt="Virus de la gripe H1N1">
+                <figcaption>Representación del virus de la gripe H1N1 de 1918.</figcaption>
+            </figure>
+
             <p>
                 Nos centraremos en una proteína llamada neuraminidasa,
                 que se encuentra en la superficie del virus y que se
@@ -132,7 +180,6 @@
                 antiviral que puede bloquear el funcionamiento de
                 esta proteína y dificultar así la propagación del virus.
             </p>
-
         </section>
 
         <hr>
@@ -144,6 +191,11 @@
                 La neuraminidasa (NA) es una proteína que se encuentra
                 en la superficie del virus de la gripe.
             </p>
+
+            <figure>
+                <img src="2hty.png" alt="Estructura molecular de la neuraminidasa">
+                <figcaption>Estructura de la neuraminidasa del virus H1N1 de 1918.</figcaption>
+            </figure>
 
             <p>
                 Su función es ayudar a que los nuevos virus puedan
@@ -162,7 +214,6 @@
                 podemos dificultar que los nuevos virus se liberen
                 y continúen propagándose.
             </p>
-
         </section>
 
         <hr>
@@ -192,7 +243,6 @@
                 De esta manera, los nuevos virus tienen más dificultades
                 para salir de las células infectadas y propagarse.
             </p>
-
         </section>
 
         <hr>
@@ -227,7 +277,6 @@
                 Nuestro objetivo será utilizar programas informáticos
                 para poder visualizar esta unión y analizarla por nuestra cuenta.
             </p>
-
         </section>
 
         <hr>
@@ -265,7 +314,6 @@
                 También podremos obtener una puntuación que nos ayudará
                 a estimar cómo de favorable es la unión entre ambas.
             </p>
-
         </section>
 
         <hr>
@@ -305,7 +353,6 @@
                     nuestros resultados con los estudios científicos.
                 </li>
             </ol>
-
         </section>
 
         <hr>
@@ -324,6 +371,16 @@
                 Nos permitirá visualizar las proteínas y observar
                 cómo se unen con el zanamivir.
             </p>
+
+            <figure>
+                <img src="1.png" alt="Primera visualización molecular en ChimeraX">
+                <figcaption>Visualización de la estructura molecular mediante ChimeraX.</figcaption>
+            </figure>
+
+            <figure>
+                <img src="2.png" alt="Segunda visualización molecular en ChimeraX">
+                <figcaption>Segunda vista de la estructura molecular en ChimeraX.</figcaption>
+            </figure>
 
             <h3>Open Babel</h3>
             <p>
@@ -349,7 +406,6 @@
                 Los utilizaremos como apoyo para trabajar con los
                 archivos, organizar los datos y procesar los resultados.
             </p>
-
         </section>
 
         <hr>
@@ -403,7 +459,6 @@
                 También compararemos nuestros resultados con la
                 estructura experimental para comprobar si son parecidos.
             </p>
-
         </section>
 
         <hr>
@@ -439,6 +494,13 @@
                     https://doi.org/10.1128/JVI.00959-08
                 </li>
 
+                <li>
+                    Alhossary, A., Handoko, S. D., Mu, Y., & Kwoh,
+                    C. K. (2015). Fast, accurate, and reliable molecular
+                    docking with QuickVina 2.
+                    <em>Bioinformatics, 31</em>(13), 2214–2216.
+                    https://doi.org/10.1093/bioinformatics/btv082
+                </li>
             </ol>
         </section>
 
